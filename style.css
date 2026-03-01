@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.controls {
+    width: 280px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.controls label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.controls input {
+    width: 100%;
+}
+
+.position-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.position-grid button {
+    padding: 5px;
+    cursor: pointer;
+}
+
+#downloadBtn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+canvas {
+    background: #ddd;
+    max-width: 100%;
+    border-radius: 8px;
+}

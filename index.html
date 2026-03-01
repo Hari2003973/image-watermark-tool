@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Watermark Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="controls">
+        <h2>Image Watermark Tool</h2>
+
+        <label>Upload Base Image</label>
+        <input type="file" id="baseImageInput" accept="image/*">
+
+        <label>Upload Watermark Image</label>
+        <input type="file" id="watermarkInput" accept="image/*">
+
+        <label>Size</label>
+        <input type="range" id="sizeSlider" min="10" max="100" value="30">
+
+        <label>Opacity</label>
+        <input type="range" id="opacitySlider" min="0" max="1" step="0.01" value="0.5">
+
+        <label>Rotation (degrees)</label>
+        <input type="range" id="rotationSlider" min="0" max="360" value="0">
+
+        <label>Position</label>
+        <div class="position-grid">
+            <button data-pos="tl">TL</button>
+            <button data-pos="tc">TC</button>
+            <button data-pos="tr">TR</button>
+            <button data-pos="ml">ML</button>
+            <button data-pos="c">C</button>
+            <button data-pos="mr">MR</button>
+            <button data-pos="bl">BL</button>
+            <button data-pos="bc">BC</button>
+            <button data-pos="br">BR</button>
+        </div>
+
+        <button id="downloadBtn">Download Image</button>
+    </div>
+
+    <canvas id="canvas"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
